@@ -1,18 +1,23 @@
-gi## Getting Started
+# Evaluacion SET Y MAP 
+## Metodo A:filterAndSortSupplies
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+implemetacion usada: 
+Set<LabSupply> ordenado = new TreeSet<>...
 
-## Folder Structure
+Explicacion: Para este metodo escoji utilizar Treeset por que necesitaba que los elementos se ordenenaran automaticamente y que no se duplicaran luego se ordenan por stock de mayor a menor y si es igual por el nombre del manager 
 
-The workspace contains two folders by default, where:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Metodo B: groupCodesbYSock
+implementacion utilizada para el map:
+Map<String, Set<String>> mapa = new HashMap<>();
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+Implementacion utilizada para los set internos:
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+Set<String> bajo = new TreeSet<>();
 
-## Dependency Management
+Set<String> medio = new TreeSet<>();
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Set<String> alto = new TreeSet<>();
+
+Explicacion:
+Utilicé un HashMap para agrupar los códigos según el nivel de stock y un TreeSet para que los códigos se almacenen ordenados y sin repetirse. Al recorrer la lista, cada código se agrega al grupo que le corresponde.
