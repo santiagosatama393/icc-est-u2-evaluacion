@@ -13,11 +13,11 @@ Map<String, Set<String>> mapa = new HashMap<>();
 
 Implementacion utilizada para los set internos:
 
-Set<String> bajo = new TreeSet<>();
+Set<String> low= new TreeSet<>();
 
-Set<String> medio = new TreeSet<>();
+Set<String> medium= new TreeSet<>();
 
-Set<String> alto = new TreeSet<>();
+Set<String> high = new TreeSet<>();
 
 Explicacion:
 Utilicé un HashMap para agrupar los códigos según el nivel de stock y un TreeSet para que los códigos se almacenen ordenados y sin repetirse. Al recorrer la lista, cada código se agrega al grupo que le corresponde.
